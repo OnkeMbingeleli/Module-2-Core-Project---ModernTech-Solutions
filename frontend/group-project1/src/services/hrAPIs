@@ -1,0 +1,15 @@
+import employeeService from './employeeService'
+import attendanceService from './attendanceService'
+import leaveService from './leaveService'
+import reviewService from './reviewService'
+import payrollService from './payrollService'
+
+export const hrApi = {
+  getEmployees: () => employeeService.getEmployees(),
+  getAttendance: () => attendanceService.getAttendance(),
+  getLeaveRequests: () => leaveService.getLeaves(),
+  submitLeaveRequest: (data) => leaveService.createLeave(data),
+  getReviews: () => reviewService.getReviews(),
+  submitReview: (data) => reviewService.createReview(data),
+  getPayrollData: () => payrollService.getPayroll()
+}
